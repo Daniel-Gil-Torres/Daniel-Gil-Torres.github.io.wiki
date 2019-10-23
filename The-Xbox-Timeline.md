@@ -252,6 +252,4 @@ animation:spin 1s linear;
   width:10px;
   height:10px;
 }
-</style>**_`* 1. > 
-***
-`_**``
+</style>
